@@ -5,21 +5,26 @@
 https://183.giatvcdn.com/giatv/giatv-tvtvtv/tvtvtv/chunks.m3u8
 #EXTINF:-1 tvg-logo="https://img1.wsimg.com/isteam/ip/c40b8a40-b6ac-42e7-ba6f-6f4d38886017/3.png",RETROXTV PLUS 4K
 https://183.giatvcdn.com/giatv/giatv-retroxmusictv/retroxmusictv/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRE1s1wItfF2mKrqm1pHUYoN0r8HAKm8ZOppZl9MRWKtLBDhDH7uIQkztAE&s=10",SUPERCABLETV FHD
+http://191.102.39.254:5000/live/5up3r5/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYOeZM3v37Sjkd0n248IJZ510hX1F-EHeGHqBFZwCN0g1T6JMB2p93w3o&s=10",CANAL 7 CR HD
 http://201.207.54.159:8000/play/a09l/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBSD5Z6qedGz0NaaTFexQBH4cFzRDNWUfWNRtIFG0RwqqebDwNyAbzsQFGiBNvlotQBqdF3M3HpxDy81HyIHiQOSkK9-2DieG2T97El1Q&s=10",CANAL 8 MULTIMEDIOS HD
 https://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFxWuDpxX69k-vwf_SZ6VCWJ3HsBOUdK3X8F_6xefPxQ&s=10",XPERTV 33 HD
 
+#EXTINF:-1,GUATEMALA 
+https://streaming.raw_grupo-retroxtv.m3u
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2ESSHetueDQugVjWGjWJemJxxZs3eL7DPmpyF2lxASw&s=10",CANAL 11 4K GT
 http://190.14.10.19:16000/play/a04n/index.m3u8
+
+
+#EXTINF:-1,MÉXICO 
+#https://streaming.raw_grupo-retroxtv.m3u
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0bKzOBJNI0YjgHfzuwwl7fb-bt876qMazSJVLxjME7Q&s",CANAL 5 MX 4K
 http://45.228.234.62:8000/play/a05x/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoZhDS0GrtS1PWWftlThcjL1anSzxHOFbFl5EtILXHfIIzPKKj0Fn3XHcrbDARmzBJHVi7yeKRJLeidJqFAeJiawmnim-NjgUhTH4RbOtk&s=10",AXN 4k MX 
 http://181.78.8.199:8000/play/a0cu/index.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRE1s1wItfF2mKrqm1pHUYoN0r8HAKm8ZOppZl9MRWKtLBDhDH7uIQkztAE&s=10",SUPERCABLETV FHD
-http://191.102.39.254:5000/live/5up3r5/playlist.m3u8
-#EXTINF:-1 tvg-logo="",
 
 #EXTINF:-1 tvg-logo="",
 
@@ -31,4 +36,8 @@ http://191.102.39.254:5000/live/5up3r5/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="",
 
+#EXTINF:-1 tvg-logo="",
 
+
+#EXTINF:-1,
+#https://streaming.raw_grupo-retroxtv.m3u
