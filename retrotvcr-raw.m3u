@@ -1,6 +1,6 @@
 #EXTM3U 
 #EXTINF:-1 tvg-logo="https://avatars.githubusercontent.com/u/369204323?v=4&size=64",retrotvcr-raw.m3u
-#https://streaming.raw_grupo-retroxtv.m3u
+#https://stream.raw_grupo-retroxtv.m3u
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxFSfrSMFNTKD4hu4jAlqWQINHcAgBBVS4P7gEO-5dbQ&s",RETROXTV 4K
 https://183.giatvcdn.com/giatv/giatv-tvtvtv/tvtvtv/chunks.m3u8
 #EXTINF:-1 tvg-logo="https://img1.wsimg.com/isteam/ip/c40b8a40-b6ac-42e7-ba6f-6f4d38886017/3.png",RETROXTV PLUS 4K
